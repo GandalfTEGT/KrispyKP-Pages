@@ -436,9 +436,9 @@ window.KRISPY_TOURNAMENTS = {
                   "player2": "WTF",
                   "slot1From": "m11",
                   "slot2From": "m12",
-                  "score1": "",
-                  "score2": "",
-                  "winner": "",
+                  "score1": "3",
+                  "score2": "0",
+                  "winner": "TRIOTD",
                   "note": "Bo5",
                   "time": ""
                 }
@@ -522,9 +522,9 @@ window.KRISPY_TOURNAMENTS = {
                   "player2": "GAZZA",
                   "slot1From": "m11",
                   "slot2From": "m10",
-                  "score1": "",
-                  "score2": "",
-                  "winner": "",
+                  "score1": "3",
+                  "score2": "2",
+                  "winner": "MC RUSTY",
                   "note": "Bo5",
                   "time": ""
                 },
@@ -549,7 +549,7 @@ window.KRISPY_TOURNAMENTS = {
                 {
                   "id": "m15",
                   "title": "Match 15",
-                  "player1": "Winner of Match 13",
+                  "player1": "MC RUSTY",
                   "player2": "KRISPY",
                   "slot1From": "m13",
                   "slot2From": "m14",
@@ -567,7 +567,7 @@ window.KRISPY_TOURNAMENTS = {
                 {
                   "id": "m17",
                   "title": "Match 17",
-                  "player1": "Loser of Match 16",
+                  "player1": "WTF",
                   "player2": "Winner of Match 15",
                   "slot1From": "m16",
                   "slot2From": "m15",
@@ -591,7 +591,7 @@ window.KRISPY_TOURNAMENTS = {
                 {
                   "id": "m18",
                   "title": "Match 18",
-                  "player1": "Winner of Match 16",
+                  "player1": "TRIOTD",
                   "player2": "Winner of Match 17",
                   "slot1From": "m16",
                   "slot2From": "m17",
