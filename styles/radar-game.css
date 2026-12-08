@@ -1,5 +1,33 @@
 .radar-rts .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
-.radar-game-trigger{position:fixed;z-index:40;left:max(14px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:9px;min-height:44px;padding:10px 14px;border:1px solid rgba(88,230,255,.42);color:#c9f7ff;background:rgba(3,14,18,.94);box-shadow:0 8px 28px #0009,inset 0 0 18px #4fd2ff12;font:800 11px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(8px)}
+.radar-game-launcher {
+  position: fixed;
+  z-index: 40;
+  left: max(14px, env(safe-area-inset-left));
+  bottom: max(14px, env(safe-area-inset-bottom));
+  /* Leave room for the fixed back-to-top button and its gap. */
+  max-width: calc(100% - max(14px, env(safe-area-inset-left)) - max(14px, env(safe-area-inset-right)) - 54px);
+  display: flex;
+  align-items: stretch;
+}
+
+.radar-game-launcher[hidden] { display: none; }
+.radar-game-active .radar-game-launcher { visibility: hidden; }
+
+.radar-game-trigger{display:flex;align-items:center;gap:9px;min-width:0;min-height:44px;padding:10px 14px;border:1px solid rgba(88,230,255,.42);color:#c9f7ff;background:rgba(3,14,18,.94);box-shadow:0 8px 28px #0009,inset 0 0 18px #4fd2ff12;font:800 11px/1 system-ui;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(8px)}
+.radar-game-dismiss {
+  flex: 0 0 44px;
+  min-height: 44px;
+  border: 1px solid rgba(88,230,255,.42);
+  border-left: 0;
+  color: #c9f7ff;
+  background: rgba(3,14,18,.94);
+  font: 600 22px/1 system-ui;
+  cursor: pointer;
+}
+
+.radar-game-dismiss:hover { background: #17333d; }
+.radar-game-dismiss:focus-visible { outline: 2px solid #c9f7ff; outline-offset: -4px; }
+.radar-game-trigger-dot { flex-shrink: 0; }
 .radar-game-trigger:hover,.radar-game-trigger:focus-visible{border-color:#7dff88;box-shadow:0 0 18px #4fd2ff44}.radar-game-trigger-dot{width:9px;height:9px;border-radius:50%;background:#7dff88;box-shadow:0 0 10px #7dff88}
 .radar-game-trigger:disabled{max-width:min(360px,calc(100vw - 28px));cursor:not-allowed;color:#9bb1b7;border-color:#52676d;box-shadow:none}.radar-game-trigger:disabled .radar-game-trigger-dot{background:#88979b;box-shadow:none}
 body.radar-game-active{overflow:hidden}.radar-game-overlay{position:fixed;z-index:1000;inset:0;padding:clamp(5px,1vw,14px);opacity:0;visibility:hidden;background:radial-gradient(circle at 50% 45%,#10343c88,transparent 55%),repeating-linear-gradient(0deg,#8be3ff08 0 1px,transparent 1px 4px),#020709;transition:opacity .18s ease,visibility .18s step-end;color:#dff8ff;font-family:Inter,Arial,sans-serif}.radar-game-visible .radar-game-overlay{opacity:1;visibility:visible;transition:opacity .18s ease,visibility 0s}.radar-game-active .radar-game-trigger{opacity:0;pointer-events:none}

@@ -402,6 +402,7 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-template-areas:
     "music videos"
+    "interactive interactive"
     "tournament tournament";
   gap: 14px;
 }
@@ -444,6 +445,40 @@
 
 .home-site-grid .btn {
   width: 100%;
+}
+
+.home-site-grid .home-interactive-card {
+  grid-area: interactive;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 200px) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px 18px;
+}
+
+.home-interactive-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-site-grid .home-interactive-card :is(h3, p) {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .home-site-grid .home-interactive-card {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+
+  .home-interactive-card h3 {
+    width: min(100%, 180px);
+  }
+
+  .home-site-grid .home-interactive-card .btn {
+    width: auto;
+  }
 }
 
 .home-tournament-shell {
@@ -549,6 +584,7 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
       "music videos"
+      "interactive interactive"
       "tournament tournament";
     gap: 10px;
   }
@@ -585,6 +621,7 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
       "music videos"
+      "interactive interactive"
       "tournament tournament";
     gap: 8px;
   }
