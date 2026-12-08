@@ -15,6 +15,7 @@
   });
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const supportedViewport = () => innerWidth >= 1200 && innerHeight >= 1000;
+  const launcherDismissalKey = "kkp-radar-launcher-dismissed";
   const session = {
     state: STATES.IDLE,
     trigger: null,
@@ -77,6 +78,8 @@
   };
 
   function installTrigger() {
+    const launcher = document.createElement("div");
+    launcher.className = "radar-game-launcher";
     const trigger = document.createElement("button");
     trigger.type = "button";
     trigger.className = "radar-game-trigger";
@@ -85,7 +88,38 @@
     trigger.setAttribute("aria-haspopup", "dialog");
     trigger.setAttribute("aria-controls", "radarGameOverlay");
     trigger.addEventListener("click", activate);
-    document.body.append(trigger);
+    const dismiss = document.createElement("button");
+    dismiss.type = "button";
+    dismiss.className = "radar-game-dismiss";
+    dismiss.setAttribute("aria-label", "Dismiss Radar Command launcher");
+    dismiss.title = "Dismiss Radar Command launcher";
+    dismiss.textContent = "×";
+
+    function restoreDismissal() {
+      try {
+        if (sessionStorage.getItem(launcherDismissalKey) === "1") launcher.hidden = true;
+      } catch {
+        // Storage can be disabled. The control still dismisses the current page.
+      }
+    }
+
+    dismiss.addEventListener("click", () => {
+      launcher.hidden = true;
+      try {
+        sessionStorage.setItem(launcherDismissalKey, "1");
+      } catch {
+        // Keep the current page dismissed even if persistence is unavailable.
+      }
+      const main = document.querySelector("main");
+      if (main) {
+        if (!main.hasAttribute("tabindex")) main.tabIndex = -1;
+        main.focus({ preventScroll: true });
+      }
+    });
+    restoreDismissal();
+    window.addEventListener("pageshow", restoreDismissal);
+    launcher.append(trigger, dismiss);
+    document.body.append(launcher);
     session.trigger = trigger;
     updateAvailability();
     window.addEventListener("resize", updateAvailability);

@@ -1,0 +1,19 @@
+# Website visual and usability polish
+
+Branch `codex/website-visual-usability-polish` is based on `c6d13446266e1dcba6c3b758e0dbe3a23ef78a39`. The branch base fast-forwarded through both owner tournament updates, `da88188` and `c6d1344`. Publication requires separate owner authority.
+
+## Changes
+
+- Home puts the Interactive card above Music and Videos in the Site Structure grid. The card reuses the approved SVG, adds a description of the studio and uses the same primary button styling as the neighbouring cards. Its compact desktop row stacks on small screens. The destination remains `/interactive/`.
+- Contact's General Enquiries and Register Interest forms share an equal two-column row on desktop and stack on narrower screens. The row follows the page margins and the fields are capped at 540px. Before the first pass, the workspace had a separate max width on desktop and reached the edges on mobile. The first pass corrected the outer margins but made the individual forms span both columns. Owner feedback on `fae67ca` restored the side-by-side arrangement. Form markup, internal layout, endpoints, privacy notices and submission logic stay in place.
+- The bottom launcher in current public main is labelled Radar Command. The adjacent dismissal button is independently operable while the launch button is disabled. Dismissal hides the whole launcher, returns focus to main and uses first-party session storage for the current tab. If storage is blocked, dismissal still applies to the current document. The launcher leaves space for Back to top. Existing availability thresholds, launch, focus restoration on exit, and game lifecycle remain in place.
+
+## Compatibility and review
+
+The Home change is outside the editable hero. A read-only projection of the card onto reviewed Website management reference `9bacb70` preserved the field values and mapping fingerprints for all three Home bindings using its actual management parser. Contact markup/runtime, tournament data, Builder export and the tournament contract are unchanged. This check does not approve rebasing or exporting an older Admin snapshot. No management contract update or Admin implementation is required for this task.
+
+Local owner preview: in the task worktree, run `py -m http.server 8765 --bind 127.0.0.1` and open `http://127.0.0.1:8765/`. Visit Home and Contact at desktop and mobile sizes. Use Tab to reach the launcher dismissal or click ×, then visit another page in the same tab. Use a fresh browser session for the launcher reset and a viewport of at least 1200 × 1000 CSS pixels for game availability. Stop the preview with Ctrl+C.
+
+Targeted Chromium checks cover 320, 390, 1024 and 1440px layouts, logo intrinsic ratio and destination, Contact panel boundaries, keyboard focus and dismissal, navigation and back, storage denial, and fresh browser contexts. Contact checks intercept both Formspree POSTs locally, exercise required fields, payload and confirmation, and use an eligible signup fixture in the browser only. Actual email delivery, physical-device and assistive-technology testing remain manual. Small before/after screenshots and local receipts are under the worktree's ignored `.validation/`.
+
+The first pass ran the acceptance browser suite (51 passed), including 40 route/viewport cases and the Radar lifecycle and controls. Its static half flagged missing image dimensions on the new homepage logo. Added intrinsic dimensions matching the holding page and reran the full static checks and focused render and interaction tests. The owner-feedback pass changes Home and Contact presentation. All 57 static checks and eight focused browser scenarios passed. These include both sides of the 980px breakpoint, both form submission flows with local interception and the existing launcher behaviour. Desktop and mobile captures are named `revised-home-*.png` and `revised-contact-*.png`. The tournament configuration Git blob matches current main.
