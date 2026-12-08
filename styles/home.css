@@ -401,17 +401,17 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-template-areas:
-    "music videos"
     "interactive interactive"
+    "music videos"
     "tournament tournament";
   gap: 14px;
 }
 
-.home-site-grid > .link-card:nth-child(1) {
+.home-music-card {
   grid-area: music;
 }
 
-.home-site-grid > .link-card:nth-child(2) {
+.home-videos-card {
   grid-area: videos;
 }
 
@@ -474,10 +474,6 @@
 
   .home-interactive-card h3 {
     width: min(100%, 180px);
-  }
-
-  .home-site-grid .home-interactive-card .btn {
-    width: auto;
   }
 }
 
@@ -583,8 +579,8 @@
   .home-site-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
-      "music videos"
       "interactive interactive"
+      "music videos"
       "tournament tournament";
     gap: 10px;
   }
@@ -620,8 +616,8 @@
   .home-site-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
-      "music videos"
       "interactive interactive"
+      "music videos"
       "tournament tournament";
     gap: 8px;
   }
