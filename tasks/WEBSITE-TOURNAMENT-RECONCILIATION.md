@@ -19,3 +19,9 @@ Carried across the reviewed renderer, Website contract and validator changes and
 - Owner test: run `py -m http.server 8765 --bind 127.0.0.1` from this worktree. Open `/tournaments/?event=td-oceania-championship-2023` and confirm the Round Robin Standings and explanation. Then open `/tournaments/?event=td-invasion-red-alert-2026`, reveal results if needed and check the latest bracket entries and forfeits. Look for canonical names on player cards and historical aliases beneath them. Use the Rules PDF link to check the Oceania explanation.
 
 External historical evidence was not re-adjudicated. Native Builder interaction and the live Website are outside this review.
+
+## Owner review adjustments
+
+The owner requested two name adjustments on review commit `8bf792e`. Both entries for canonical KRISPY now use the in-game name KRISPYKP. Brotherhood of Lag is now JORDS in Home Nations 2023 and Oceania 2023, with the original in-game alias and its recorded casing retained in each event. Updated linked entrants and winners (13 references), one results row and two standings entries. A comparison against `8bf792e` confirms these 20 identity fields are the entire data change. Scores, ranks, stage scope, match links, notes and provenance remain intact. Regenerated only the four rules PDFs that contain those player entries.
+
+The revision passed all 73 standard Website checks, including the desktop and mobile identity test for five events and 250 displayed match records. All five PDFs passed the content verifier. Builder compatibility evidence above belongs to the preceding review commit.

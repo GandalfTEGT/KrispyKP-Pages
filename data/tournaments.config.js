@@ -621,7 +621,7 @@ window.KRISPY_TOURNAMENTS = {
           "seed": "2",
           "flag": "Scotland",
           "flagImage": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20480%22%20aria-label%3D%22Flag%20of%20Scotland%22%20role%3D%22img%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22800%22%20height%3D%22480%22%20fill%3D%22%23005eb8%22%20%2F%3E%3Cpath%20d%3D%22M0%200%20800%20480M800%200%200%20480%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2280%22%20%2F%3E%3C%2Fsvg%3E",
-          "inGameName": "ӄʀɨֆքʏ",
+          "inGameName": "KRISPYKP",
           "note": ""
         },
         {
@@ -2248,7 +2248,7 @@ window.KRISPY_TOURNAMENTS = {
           "seed": "15",
           "flag": "",
           "flagImage": "",
-          "inGameName": "KRISPY",
+          "inGameName": "KRISPYKP",
           "note": ""
         },
         {
@@ -2649,7 +2649,7 @@ window.KRISPY_TOURNAMENTS = {
                 {
                   "id": "2023hb-r2m2",
                   "title": "2023HB-R2M2",
-                  "player1": "BROTHERHOOD OF LAG",
+                  "player1": "JORDS",
                   "player2": "AOD",
                   "slot1From": "",
                   "slot2From": "",
@@ -2669,7 +2669,7 @@ window.KRISPY_TOURNAMENTS = {
                   "id": "2023hb-r3m1",
                   "title": "2023HB-R3M1",
                   "player1": "JAMIE",
-                  "player2": "BROTHERHOOD OF LAG",
+                  "player2": "JORDS",
                   "slot1From": "",
                   "slot2From": "",
                   "score1": "4",
@@ -2701,13 +2701,13 @@ window.KRISPY_TOURNAMENTS = {
                 {
                   "id": "2023hb-r4m1",
                   "title": "2023HB-R4M1",
-                  "player1": "BROTHERHOOD OF LAG",
+                  "player1": "JORDS",
                   "player2": "KHANO",
                   "slot1From": "",
                   "slot2From": "",
                   "score1": "4",
                   "score2": "1",
-                  "winner": "BROTHERHOOD OF LAG",
+                  "winner": "JORDS",
                   "note": "Group stage",
                   "time": "",
                   "provenance": "screenshot evidence supplied by owner"
@@ -2749,12 +2749,12 @@ window.KRISPY_TOURNAMENTS = {
                   "id": "2023hb-r5m2",
                   "title": "2023HB-R5M2",
                   "player1": "BRUZER",
-                  "player2": "BROTHERHOOD OF LAG",
+                  "player2": "JORDS",
                   "slot1From": "",
                   "slot2From": "",
                   "score1": "1",
                   "score2": "4",
-                  "winner": "BROTHERHOOD OF LAG",
+                  "winner": "JORDS",
                   "note": "Group stage",
                   "time": "",
                   "provenance": "screenshot evidence supplied by owner"
@@ -2877,7 +2877,7 @@ window.KRISPY_TOURNAMENTS = {
           "note": ""
         },
         {
-          "name": "BROTHERHOOD OF LAG",
+          "name": "JORDS",
           "seed": "8",
           "flag": "",
           "flagImage": "",
@@ -2987,7 +2987,7 @@ window.KRISPY_TOURNAMENTS = {
           "entries": [
             "JAMIE — 16 pts",
             "AOD — 15 pts",
-            "BROTHERHOOD OF LAG — 11 pts",
+            "JORDS — 11 pts",
             "BRUZER — 7 pts",
             "KHANO — 4 pts"
           ]
@@ -3060,7 +3060,7 @@ window.KRISPY_TOURNAMENTS = {
                   "id": "rr3",
                   "title": "Match 3",
                   "player1": "JOHNNY",
-                  "player2": "BROTHERHOOD OF LAG",
+                  "player2": "JORDS",
                   "slot1From": "",
                   "slot2From": "",
                   "score1": "4",
@@ -3090,7 +3090,7 @@ window.KRISPY_TOURNAMENTS = {
                 {
                   "id": "rr5",
                   "title": "Match 5",
-                  "player1": "BROTHERHOOD OF LAG",
+                  "player1": "JORDS",
                   "player2": "NOBLESUB",
                   "slot1From": "",
                   "slot2From": "",
@@ -3121,13 +3121,13 @@ window.KRISPY_TOURNAMENTS = {
                 {
                   "id": "rr7",
                   "title": "Match 7",
-                  "player1": "BROTHERHOOD OF LAG",
+                  "player1": "JORDS",
                   "player2": "GAZEELORPS",
                   "slot1From": "",
                   "slot2From": "",
                   "score1": "4",
                   "score2": "3",
-                  "winner": "BROTHERHOOD OF LAG",
+                  "winner": "JORDS",
                   "note": "Bo7",
                   "time": ""
                 },
@@ -3179,7 +3179,7 @@ window.KRISPY_TOURNAMENTS = {
                   "id": "rr11",
                   "title": "Match 11",
                   "player1": "PEASY",
-                  "player2": "BROTHERHOOD OF LAG",
+                  "player2": "JORDS",
                   "slot1From": "",
                   "slot2From": "",
                   "score1": "4",
@@ -3209,13 +3209,13 @@ window.KRISPY_TOURNAMENTS = {
                 {
                   "id": "rr13",
                   "title": "Match 13",
-                  "player1": "BROTHERHOOD OF LAG",
+                  "player1": "JORDS",
                   "player2": "WAR MACHINE",
                   "slot1From": "",
                   "slot2From": "",
                   "score1": "4",
                   "score2": "2",
-                  "winner": "BROTHERHOOD OF LAG",
+                  "winner": "JORDS",
                   "note": "Bo7",
                   "time": ""
                 },
@@ -3284,7 +3284,7 @@ window.KRISPY_TOURNAMENTS = {
           "note": ""
         },
         {
-          "name": "BROTHERHOOD OF LAG",
+          "name": "JORDS",
           "seed": "5",
           "flag": "",
           "flagImage": "",
@@ -3355,7 +3355,7 @@ window.KRISPY_TOURNAMENTS = {
         },
         {
           "place": "5th",
-          "name": "BROTHERHOOD OF LAG",
+          "name": "JORDS",
           "note": "10 pts, 2-3"
         },
         {
@@ -3372,7 +3372,7 @@ window.KRISPY_TOURNAMENTS = {
             "JOHNNY — 16 pts (4-1)",
             "NOBLE — 14 pts (3-2)",
             "GAZEELORPS — 12 pts (1-4)",
-            "BROTHERHOOD OF LAG — 10 pts (2-3)",
+            "JORDS — 10 pts (2-3)",
             "WAR MACHINE — 10 pts (0-5)"
           ]
         }
