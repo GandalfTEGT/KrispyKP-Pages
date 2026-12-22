@@ -591,9 +591,9 @@ window.KRISPY_TOURNAMENTS = {
               "matches": [
                 {
                   "id": "m18",
-                  "title": "WTF",
+                  "title": "Match 18",
                   "player1": "TRIOTD",
-                  "player2": "Winner of Match 17",
+                  "player2": "WTF",
                   "slot1From": "m16",
                   "slot2From": "m17",
                   "score1": "1",
