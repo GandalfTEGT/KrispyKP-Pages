@@ -572,9 +572,9 @@ window.KRISPY_TOURNAMENTS = {
                   "player2": "KRISPY",
                   "slot1From": "m16",
                   "slot2From": "m15",
-                  "score1": "",
-                  "score2": "",
-                  "winner": "",
+                  "score1": "3",
+                  "score2": "1",
+                  "winner": "WTF",
                   "note": "Bo5",
                   "time": ""
                 }
@@ -591,7 +591,7 @@ window.KRISPY_TOURNAMENTS = {
               "matches": [
                 {
                   "id": "m18",
-                  "title": "Match 18",
+                  "title": "WTF",
                   "player1": "TRIOTD",
                   "player2": "Winner of Match 17",
                   "slot1From": "m16",
